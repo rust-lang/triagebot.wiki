@@ -37,3 +37,7 @@ To ping the team `XXX`, simply leave a comment with the command:
 ```
 @rustbot ping XXX
 ```
+
+## Related issues
+
+* Requested in https://github.com/rust-lang/triagebot/issues/169
