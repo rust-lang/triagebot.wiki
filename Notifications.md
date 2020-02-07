@@ -6,24 +6,24 @@ It can also be edited via Zulip. Any Rust organization member can edit their Zul
 
 The following commands are supported:
 
- * acknowledge <url>
- * acknowledge <idx>
+ * `acknowledge <url>`
+ * `acknowledge <idx>`
 
 These both acknowledge (and remove) a notification from the list.
 
- * add <url> <description... (multiple words)>
+ * `add <url> <description... (multiple words)>`
 
 This adds a new notification to the list.
 
- * move <from> <to>
+ * `move <from> <to>`
 
 This moves the notification at index `from` to the index `to`.
 
- * meta <idx> <metadata...>
+ * `meta <idx> <metadata...>`
 
 This adds some text as a sub-bullet to the notification at `idx`. If the metadata is empty, the text is removed.
 
- * as <github username> <command...>
+ * `as <github username> <command...>`
 
 This executes any of the above commands as if you were the other GH user.
 
