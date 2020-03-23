@@ -21,3 +21,16 @@ Note that the command can either terminate with a `.` or a newline -- otherwise,
 ## Errors
 
 The bot currently restricts the labels that can be applied by people outside the Rust teams. For example, they can't add the I-unsound label. Most of the time, you shouldn't hit this. Feel free to ping the release team if you feel that a label should be added to the set of allowed labels!
+
+## Enabling
+
+```toml
+[relabel]
+# any label is allowed to be set by team members (anyone on a team in rust-lang/team)
+# but these can be set by anyone in the world
+allow-unauthenticated = [
+    "C-*", # any C- prefixed label will be allowed for anyone, independent of authorization with rust-lang/team
+    "!C-bug", # but not C-bug (order does not matter)
+]
+
+```
