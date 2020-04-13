@@ -6,6 +6,8 @@ We have supporting automation for both parts.
 
 First, on the rust-lang/compiler-team repository, an issue with the major-change label is created via the template. Once that's opened, it automatically gains the "to-announce" label which should be removed when it's announced at a compiler team meeting.
 
+For seconds, you tell rustbot `@rustbot seconded` or `@rustbot second` and it will apply the relevant label. Only team members can do so.
+
 Configuration:
 
 ```toml
