@@ -13,7 +13,6 @@ You can also write the same command in a few other ways:
 ```
 @rustbot modify labels to +T-lang and -T-compiler
 @rustbot modify labels: +T-lang and -T-compiler
-@rustbot modify labels to +T-lang and -T-compiler
 ```
 
 Note that the command can either terminate with a `.` or a newline -- otherwise, the bot will not parse the command successfully.
