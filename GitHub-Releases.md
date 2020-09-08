@@ -2,7 +2,7 @@ The bot can be used to automatically create releases on GitHub when a tag is pus
 
 Triagebot will run the synchronization every time a commit is pushed to the changelog branch, or when a new tag is created.
 
-# Configuration
+## Configuration
 
 To enable automatically creating GitHub Releases, add this to the `triagebot.toml` at the root of your repository:
 
