@@ -8,6 +8,8 @@ Available shortcuts:
 * ready
 * author
 
+---
+
 ### ready
 
 Assigns the `S-waiting-on-review` tag on the pull request and removes `S-waiting-on-author` if present.
