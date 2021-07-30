@@ -22,7 +22,7 @@ It will also ping the user that opened the pull request.
 
 ## Configuration
 
-To enable on a repository, add the following to a triagebot.toml file in the repository root.
+To enable all shortcuts on a repository, add the following to a triagebot.toml file in the repository root
 ```
 [shortcut]
 ```
