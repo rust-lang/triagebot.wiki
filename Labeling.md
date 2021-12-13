@@ -1,4 +1,4 @@
-This bot allows anyone to apply labels to issues.
+This bot allows anyone to apply certain labels to issues.
 
 The specific grammar can be found in https://github.com/rust-lang/triagebot/blob/master/parser/src/command/relabel.rs, but some examples are listed below. The grammar is intended to be fairly intuitive for people, to prevent needing to reach for documentation when using the bot.
 
