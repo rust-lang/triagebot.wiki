@@ -2,7 +2,7 @@ The bot can be used to "ping" teams of people that do not have corresponding Git
 
 When a team is pinged, we will both post a message to the issue and add a label. The message will include a `cc` line that `@`-mentions all members of the team.
 
-[ICE-breaker teams]: https://rust-lang.github.io/rustc-guide/ice-breaker/about.html
+[ICE-breaker teams]: https://rustc-dev-guide.rust-lang.org/notification-groups/
 
 ## Teams that can be pinged
 
