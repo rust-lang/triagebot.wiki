@@ -7,18 +7,23 @@ An example of usage is: `@rustbot ready`
 Available shortcuts:
 * ready
 * author
+* blocked
 
 ---
 
 ### ready
 
-Assigns the `S-waiting-on-review` tag on the pull request and removes `S-waiting-on-author` if present.
+Assigns the `S-waiting-on-review` tag on the pull request and removes both `S-waiting-on-author` and `S-blocked` if present.
 It will also ping assigned people to the pull request.
 
 ### author
 
-Assigns the `S-waiting-on-author` tag on the pull request and removes `S-waiting-on-review` if present.
+Assigns the `S-waiting-on-author` tag on the pull request and removes both `S-waiting-on-review` and `S-blocked` if present.
 It will also ping the user that opened the pull request.
+
+### blocked
+
+Assigns the `S-blocked` tag on the pull request and removes both `S-waiting-on-author` and `S-waiting-on-review` if present.
 
 ## Configuration
 
