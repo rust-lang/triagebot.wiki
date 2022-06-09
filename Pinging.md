@@ -2,11 +2,11 @@ The bot can be used to "ping" teams of people that do not have corresponding Git
 
 When a team is pinged, we will both post a message to the issue and add a label. The message will include a `cc` line that `@`-mentions all members of the team.
 
-[ICE-breaker teams]: https://rustc-dev-guide.rust-lang.org/notification-groups/
+[ICE-breaker teams]: https://rustc-dev-guide.rust-lang.org/notification-groups/about.html
 
 ## Teams that can be pinged
 
-To be pinged, teams have to be created in the [Rust team repository]. Frequently those teams will be marked as `marker-team`, meaning that they do not appear on the website. The [LLVM ICE-breaker team] is an example.
+To be pinged, teams have to be created in the [Rust team repository]. Frequently, those teams will be marked as `marker-team`, meaning that they do not appear on the website. The [LLVM ICE-breaker team] is an example.
 
 [Rust team repository]: https://github.com/rust-lang/team
 [LLVM ICE-breaker team]: https://github.com/rust-lang/team/blob/master/teams/icebreakers-llvm.toml#L2
