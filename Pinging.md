@@ -15,7 +15,7 @@ To be pinged, teams have to be created in the [Rust team repository]. Frequently
 
 To enable the team `XXX` (or "someothername") to be pinged, you have to add section to the `triagebot.toml` file at the root of a repository, like so:
 
-```
+```toml
 [ping.XXX]
 alias = ["someothername"]
 message = """\
