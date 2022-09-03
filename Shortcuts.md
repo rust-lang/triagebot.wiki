@@ -6,6 +6,7 @@ An example of usage is: `@rustbot ready`
 
 Available shortcuts:
 * ready
+* review
 * author
 * blocked
 
@@ -15,6 +16,10 @@ Available shortcuts:
 
 Assigns the `S-waiting-on-review` tag on the pull request and removes both `S-waiting-on-author` and `S-blocked` if present.
 It will also ping assigned people to the pull request.
+
+### review
+
+`review` is an alias for `ready`.
 
 ### author
 
