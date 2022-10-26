@@ -42,3 +42,12 @@ exclude_labels = [
     "T-*",
 ]
 ```
+
+## Triggered by new PRs
+
+Labels can be added to any PR when it is opened. Set the `new_pr = true` config option to enable this. For example:
+
+```toml
+[autolabel."S-waiting-on-review"]
+new_pr = true
+```
