@@ -1,5 +1,7 @@
-Footer page *https://cromarket.app/
+Footer page *https://cromarket.app/41048
+
 https://app.1inch.io/
+
 https://www.niftygateway.com/itemdetail/primary/0x6a53ffc53672af0543df80733639725062f1a7d9/5
 https://everstake.one/blog/klaytn-as-a-permissionless-blockchain-new-approach
 
