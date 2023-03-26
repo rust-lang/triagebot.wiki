@@ -1,4 +1,14 @@
-Footer page *https://cromarket.app/https://app.1inch.io/https://www.niftygateway.com/itemdetail/primary/0x6a53ffc53672af0543df80733639725062f1a7d9/5https://everstake.one/blog/klaytn-as-a-permissionless-blockchain-new-approachhttps://twitter.com/uniclyNFT/status/1394323254970564609?s=20https://discord.com/oauth2/authorize?client_id=161660517914509312&scope=bot%20identify%20guilds%20applications.commands&response_type=code&redirect_uri=https://dyno.gg/return&permissions=1513962695871&state=yM2uE9_8CuzKEQdtC_Mc9Website
+Footer page *https://cromarket.app/
+https://app.1inch.io/
+https://www.niftygateway.com/itemdetail/primary/0x6a53ffc53672af0543df80733639725062f1a7d9/5
+https://everstake.one/blog/klaytn-as-a-permissionless-blockchain-new-approach
+
+https://twitter.com/uniclyNFT/status/1394323254970564609?s=20
+
+https://discord.com/oauth2/authorize?client_id=161660517914509312&scope=bot%20identify%20guilds%20applications.commands&response_type=code&redirect_uri=
+
+https://dyno.gg/return&permissions=1513962695871&state=yM2uE9_8CuzKEQdtC_Mc9Website
+
 https://boredapeyachtclub.com/#/
 
 Twitter
