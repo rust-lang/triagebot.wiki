@@ -25,6 +25,8 @@ The bot currently restricts the labels that can be applied by people outside the
 
 ## Enabling
 
+The configuration lives in the file `triagebot.toml` in the repository the issue belongs to.
+
 ```toml
 [relabel]
 # any label is allowed to be set by team members (anyone on a team in rust-lang/team)
