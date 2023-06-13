@@ -1,4 +1,3 @@
-`@bot glacier "https://gist.github.com/rust-play/xxx"`
+# Triagebot documentation has moved
 
-This adds the option to track ICEs. Do note that the gist must be from a playground link.
-The link must also be in quotes (`""`).
+This page has moved to <https://forge.rust-lang.org/triagebot/glacier.html>.
